@@ -24,7 +24,12 @@ SECRET_KEY = 'django-insecure-$e&^wemedcyd-4(cqf(cg-qtt=m9cm11^b_q_l18ppe7y&4-pt
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'fin12.onrender.com']
+ALLOWED_HOSTS = [
+    '127.0.0.1',
+    'localhost',
+    'fin12-2fi3.onrender.com',  # Your Render deployment domain
+]
+
 
 
 
@@ -142,4 +147,5 @@ REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': (
         'rest_framework_simplejwt.authentication.JWTAuthentication',
     ),
+
 }
